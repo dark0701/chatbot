@@ -5,7 +5,7 @@ import aiohttp
 import threading
 
 # --- CONFIGURATION ---
-GEMINI_API_KEY = "AIzaSyCN0niD2hAkY748mlyAtxZDZyBlM-m9ZYg"
+GEMINI_API_KEY = "create your api in google labs"
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent"
 
 SERPAPI_KEY = "YOUR_SERPAPI_KEY"  # Replace with your SerpAPI key
@@ -211,3 +211,4 @@ def start_gui():
 # ---------------- MAIN ----------------
 if __name__ == "__main__":
     start_gui()
+
